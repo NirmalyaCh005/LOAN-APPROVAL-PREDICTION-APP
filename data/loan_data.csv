@@ -1,0 +1,51 @@
+gender,married,dependents,education,self_employed,applicant_income,coapplicant_income,loan_amount,loan_amount_term,credit_history,property_area,loan_status
+Male,Yes,0,Graduate,No,5720,0,110,360,1,Urban,Y
+Male,Yes,1,Graduate,No,3076,1500,126,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,5000,1800,208,360,1,Urban,Y
+Male,Yes,2,Graduate,No,2340,2546,100,360,1,Urban,Y
+Male,No,0,Not Graduate,No,3276,0,78,360,1,Urban,N
+Male,Yes,0,Graduate,Yes,5417,4196,267,360,1,Urban,Y
+Male,Yes,0,Not Graduate,No,2333,1516,95,360,1,Urban,Y
+Female,Yes,2,Graduate,No,3036,2504,158,360,0,Semiurban,N
+Male,Yes,0,Graduate,No,4006,1526,168,360,1,Urban,Y
+Male,Yes,1,Graduate,No,12841,10968,349,360,1,Semiurban,N
+Male,Yes,2,Graduate,No,3200,700,70,360,1,Urban,Y
+Male,No,0,Graduate,No,2500,1840,109,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,3073,810,200,360,1,Urban,Y
+Male,No,0,Graduate,No,1853,2840,114,360,1,Rural,Y
+Male,Yes,2,Graduate,No,1299,1086,17,120,1,Urban,Y
+Male,No,0,Graduate,No,4950,0,125,360,1,Semiurban,Y
+Male,No,1,Not Graduate,No,3596,0,100,240,1,Urban,Y
+Male,No,0,Graduate,No,3510,0,76,360,1,Urban,N
+Male,Yes,0,Not Graduate,No,4887,0,133,360,1,Rural,N
+Male,Yes,0,Graduate,No,2600,3500,115,360,1,Urban,Y
+Male,Yes,0,Graduate,No,7660,0,104,360,0,Urban,N
+Female,No,0,Graduate,No,2900,0,71,360,1,Rural,Y
+Male,Yes,1,Not Graduate,No,1958,1456,60,300,1,Urban,Y
+Male,Yes,2,Not Graduate,No,3365,1917,112,360,0,Rural,N
+Male,Yes,0,Graduate,No,3717,2925,151,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,9560,0,191,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,2799,2253,122,360,1,Semiurban,Y
+Male,Yes,2,Not Graduate,No,4226,1040,110,360,1,Urban,Y
+Male,No,0,Not Graduate,No,1442,0,35,360,1,Urban,N
+Male,No,2,Graduate,No,3750,2083,120,360,1,Semiurban,Y
+Male,Yes,1,Graduate,No,4166,3369,201,360,1,Urban,Y
+Male,No,0,Graduate,No,3167,0,74,360,1,Urban,N
+Male,No,0,Graduate,No,4692,0,106,360,1,Rural,N
+Male,Yes,0,Graduate,No,3500,1667,114,360,1,Semiurban,Y
+Male,No,0,Graduate,No,12500,3000,320,360,1,Urban,N
+Male,Yes,0,Graduate,No,2275,2067,100,360,1,Urban,Y
+Male,Yes,0,Graduate,No,2424,2400,116,360,1,Semiurban,Y
+Female,No,0,Graduate,No,4000,0,100,360,1,Urban,Y
+Male,No,0,Graduate,No,4166,0,116,360,0,Urban,N
+Male,No,3+,Graduate,No,3750,0,84,360,1,Urban,Y
+Male,No,0,Graduate,No,3200,0,86,360,1,Semiurban,Y
+Female,No,0,Graduate,No,2600,0,60,360,1,Urban,Y
+Male,Yes,0,Graduate,No,2400,1875,121,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,3941,2336,134,360,1,Semiurban,Y
+Female,Yes,0,Graduate,No,5649,0,44,360,1,Urban,Y
+Male,Yes,1,Graduate,No,5821,0,144,360,1,Urban,Y
+Male,Yes,1,Graduate,No,5649,1958,125,360,1,Urban,Y
+Female,No,0,Graduate,No,5815,0,96,360,1,Urban,Y
+Male,Yes,0,Graduate,No,3119,2369,120,360,1,Urban,Y
+Male,Yes,0,Graduate,No,1750,2019,85,360,1,Semiurban,Y
